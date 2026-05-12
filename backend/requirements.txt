@@ -1,0 +1,13 @@
+groq
+fastapi
+uvicorn
+python-dotenv
+SpeechRecognition
+pyttsx3
+psutil
+PyAutoGUI
+Pillow
+pycaw
+screen-brightness-control
+customtkinter
+pyaudio
